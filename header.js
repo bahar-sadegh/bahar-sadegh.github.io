@@ -1,0 +1,1 @@
+(()=>{const h=document.querySelector('body > header');if(!h)return;const update=()=>h.classList.toggle('scrolled',window.scrollY>0);window.addEventListener('scroll',update,{passive:true});update();})();
